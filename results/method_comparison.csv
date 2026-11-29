@@ -1,0 +1,5 @@
+method,features,silhouette_gower,ari_vs_kprototypes,sizes,churn_by_cluster
+K-Prototypes,Mixed (all 19),0.31030160188674927,1.0,3270 / 2175 / 1598,43.8% / 14.7% / 7.3%
+K-Means,Numeric only (3),0.22473302483558655,0.7131647691242397,2689 / 2200 / 2154,47.1% / 15.4% / 12.3%
+K-Modes,Categorical only (16),0.32449159026145935,0.604270301403947,3605 / 1908 / 1530,42.2% / 12.3% / 7.4%
+K-Medoids + Gower,Mixed (all 19),0.33018821477890015,0.6913398439061446,3450 / 2065 / 1528,43.1% / 13.0% / 7.4%
