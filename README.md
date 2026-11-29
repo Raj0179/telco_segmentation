@@ -4,7 +4,7 @@ Data Mining assignment: customer segmentation of the
 [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 dataset, presented as a Streamlit dashboard.
 
-**Live app:** _paste your Streamlit link here_
+**Live app:** https://telcosegmentation-e6esddxmpdmn7va3qufpmh.streamlit.app/
 
 ## Method
 - Cleaning: 11 blank `TotalCharges` (all `tenure = 0`) set to 0
